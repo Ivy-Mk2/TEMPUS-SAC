@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./mvnw clean *)",
+      "Bash(java -version)",
+      "Bash(javac -version)",
+      "Bash(npx --yes create-react-app .)",
+      "Read(//home/dasupn/TEMPUS SAC/**)",
+      "Bash(npx create-react-app *)",
+      "Bash(npm install *)",
+      "Bash(curl -s http://localhost:8080/api/empleados)",
+      "Bash(curl -s http://localhost:8081/api/empleados)",
+      "Bash(curl -s -X POST http://localhost:8081/api/empleados -H 'Content-Type: application/json' -d '{\"nombres\":\"Ana Maria\",\"apellidos\":\"García López\",\"correo\":\"ana.garcia@tempus.pe\",\"area\":\"Tecnología\"}')",
+      "Bash(python3 -m json.tool)",
+      "Bash(curl -s -X POST http://localhost:8081/api/empleados -H 'Content-Type: application/json' -d '{\"nombres\":\"Carlos\",\"apellidos\":\"Ramírez Torres\",\"correo\":\"carlos.ramirez@tempus.pe\",\"area\":\"Recursos Humanos\"}')",
+      "Bash(curl -s -X POST http://localhost:8081/api/empleados -H 'Content-Type: application/json' -d '{\"nombres\":\"Lucía\",\"apellidos\":\"Mendoza Vega\",\"correo\":\"lucia.mendoza@tempus.pe\",\"area\":\"Contabilidad\"}')",
+      "Bash(npm start *)",
+      "Bash(echo \"Frontend PID=$!\")"
+    ]
+  }
+}
